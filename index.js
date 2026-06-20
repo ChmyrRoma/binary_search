@@ -27,6 +27,8 @@ function findMissingNumbers(arr, start) {
   return [firstMissing, secondMissing];
 }
 
+// Example usage
 const sortedNumbersArray = [1, 3, 4, 5, 6, 7, 8, 10];
 
 findMissingNumbers(sortedNumbersArray, 1);
+// Output: [2, 9]
